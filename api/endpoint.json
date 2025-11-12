@@ -1,0 +1,265 @@
+{
+	"info": {
+		"_postman_id": "ac106929-318f-4b7f-b86b-8be790dd7132",
+		"name": "Anuvat",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "3750980",
+		"_collection_link": "https://lumateam.postman.co/workspace/606-Digital~c4adf399-dcba-430d-923a-e9ddd7f91f62/collection/3750980-ac106929-318f-4b7f-b86b-8be790dd7132?action=share&source=collection_link&creator=3750980"
+	},
+	"item": [
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"testapi@gmail.com\",\n    \"password\": \"test9099api9099\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://anouvot.web.app/api/v1/auth/login",
+					"protocol": "https",
+					"host": [
+						"anouvot",
+						"web",
+						"app"
+					],
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"login"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://anouvot.web.app/api/v1/auth/login' \\\n--header 'Content-Type: application/json' \\\n--data '{\n    \"email\": \"testapi@gmail.com\",\n    \"password\": \"test9099api9099\"\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "Join Classroom",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{ID_TOKEN}}"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"classCode\": \"3V6P6N\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://anouvot.web.app/api/v1/classrooms/join",
+					"protocol": "https",
+					"host": [
+						"anouvot",
+						"web",
+						"app"
+					],
+					"path": [
+						"api",
+						"v1",
+						"classrooms",
+						"join"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Classroom Details",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{ID_TOKEN}}"
+					}
+				],
+				"url": {
+					"raw": "https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/details",
+					"protocol": "https",
+					"host": [
+						"anouvot",
+						"web",
+						"app"
+					],
+					"path": [
+						"api",
+						"v1",
+						"classrooms",
+						"{{ID_CLASSROOM}}",
+						"details"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/details' \\\n--header 'Authorization: Bearer {{ID_TOKEN}}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Classroom Materials",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{ID_TOKEN}}"
+					}
+				],
+				"url": {
+					"raw": "https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/materials",
+					"protocol": "https",
+					"host": [
+						"anouvot",
+						"web",
+						"app"
+					],
+					"path": [
+						"api",
+						"v1",
+						"classrooms",
+						"{{ID_CLASSROOM}}",
+						"materials"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/materials' \\\n--header 'Authorization: Bearer {{ID_TOKEN}}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Practice Assignments",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{ID_TOKEN}}"
+					}
+				],
+				"url": {
+					"raw": "https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/assignments",
+					"protocol": "https",
+					"host": [
+						"anouvot",
+						"web",
+						"app"
+					],
+					"path": [
+						"api",
+						"v1",
+						"classrooms",
+						"{{ID_CLASSROOM}}",
+						"assignments"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/assignments' \\\n--header 'Authorization: Bearer {{ID_TOKEN}}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Submission Assignments",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{ID_TOKEN}}"
+					}
+				],
+				"url": {
+					"raw": "https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/assignments?type=submission",
+					"protocol": "https",
+					"host": [
+						"anouvot",
+						"web",
+						"app"
+					],
+					"path": [
+						"api",
+						"v1",
+						"classrooms",
+						"{{ID_CLASSROOM}}",
+						"assignments"
+					],
+					"query": [
+						{
+							"key": "type",
+							"value": "submission"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://anouvot.web.app/api/v1/classrooms/{{ID_CLASSROOM}}/assignments?type=submission' \\\n--header 'Authorization: Bearer {{ID_TOKEN}}'\n"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "token",
+			"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjdlYTA5ZDA1NzI2MmU2M2U2MmZmNzNmMDNlMDRhZDI5ZDg5Zjg5MmEiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vcHJhY3RpY2VwZXJmZWN0LW9vdHhoIiwiYXVkIjoicHJhY3RpY2VwZXJmZWN0LW9vdHhoIiwiYXV0aF90aW1lIjoxNzYxNzg4NDk0LCJ1c2VyX2lkIjoiNDBIN01mc0VVV2hrNEw0bWZsaThtUEJCcndXMiIsInN1YiI6IjQwSDdNZnNFVVdoazRMNG1mbGk4bVBCQnJ3VzIiLCJpYXQiOjE3NjE3ODg0OTQsImV4cCI6MTc2MTc5MjA5NCwiZW1haWwiOiJ0ZXN0YXBpQGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJ0ZXN0YXBpQGdtYWlsLmNvbSJdfSwic2lnbl9pbl9wcm92aWRlciI6InBhc3N3b3JkIn19.vdtCcCXJFet6yeCGgCAeEjt-Zog345b00uYsCA_XDOhF95BqvlmWLPlENyol9VYfDSAO33hMfaEZPsvdeZnJuOd4STsb25kM-CRmmlY6G9kXl4VJft-9jEp6Y-8e-6N6XXGzpvDvTYXlAI7lntzPGB5AHPYoh1Bwxp4RqBcUWMY1xk1FRhJVVTGupTgr8i5G0cAod55-DIAbE_iW8jbzjT8EcpsRv17491DNVGMHa_aeVF-A2Rlr-muGnUug61aqS9rEztTLkKAHBgBrrPSLEykxNc9VBqSizugTty34fNlcbN2DTlPNt64pRXHUsCdzmwuEyIaAEJdBThdZsvIC-w",
+			"type": "string"
+		},
+		{
+			"key": "email",
+			"value": "testapi@gmail.com",
+			"type": "string"
+		},
+		{
+			"key": "ID_CLASSROOM",
+			"value": "SNFMC37EflogtvFyX8wj",
+			"type": "string"
+		}
+	]
+}
